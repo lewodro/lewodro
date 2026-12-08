@@ -1,11 +1,43 @@
+<div align="center">
+
 # vitaliu / lewodro
 
-cs & stats @ ubc. building local ai tools, agent systems, and games.
+`cs & stats @ ubc` · local ai, agents, systems, and games
 
-### projects
+</div>
 
-- [Atlas](https://github.com/lewodro/atlas) — a Python workspace for local AI agents, with on-disk memory, model runtimes, terminal and Git tools, and MCP integration.
-- [Last Seat](https://github.com/lewodro/autonomous-agent-economy) — a shared browser world with persistent agents, live games, bounded memory, and an internal credit economy. Rust handles the game rules; Node.js hosts the world.
-- [ASCIICRAFT](https://github.com/lewodro/asciicraft) — a procedural voxel world rendered as colored characters in the terminal, with a small browser version.
+```text
+        ╭────────────────────╮
+        │  lewodro@github    │
+        ╰─────────┬──────────╯
+          agents · tools · worlds
+```
 
-interested in local inference, agent harnesses, math, statistics, and machine learning.
+### `~/about`
+
+i'm studying cs at ubc. most of what i build sits somewhere between local inference, agent tooling, and game worlds. math and statistics keep pulling me back in too.
+
+```text
+$ currently_building
+atlas  last-seat  agent-hooks
+
+$ languages
+python  typescript  rust
+```
+
+### `~/projects`
+
+- **[Atlas](https://github.com/lewodro/atlas)** — a local-first AI agent workspace with persistent memory, local model support, terminal and Git tools, and MCP integration. Built mainly in Python.
+- **[Last Seat](https://github.com/lewodro/autonomous-agent-economy)** — a shared browser world with persistent agents, live games, bounded memory, and an internal credit economy. Rust decides game outcomes; Node.js runs the shared world.
+- **[Agent Hooks](https://github.com/lewodro/agent-hooks)** — event-driven tooling that wakes agents from Solana observations. Deterministic filters and review boundaries sit between an agent's proposal and execution.
+- **[ASCIICRAFT](https://github.com/lewodro/asciicraft)** — a procedural voxel world raycast into colored terminal characters, with a small browser version.
+
+### `~/interests`
+
+`local inference` · `agent harnesses` · `multi-agent systems` · `math / stats / ml` · `open source`
+
+```text
+  /_/\
+ ( o.o )  back to building
+  > ^ <
+```
